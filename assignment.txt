@@ -1,0 +1,102 @@
+Page 1 of 4 
+ Assignment  - 01 End-to-End Data Science 
+Report  
+Course: - 4306 - Data Science  
+Assignment Type:  - Individual Report  
+Length:  - 5 pages (excluding references and appendices)  
+Due Date:  - 2026 February 28  
+ 
+Objective  
+Students will apply the data science process  taught in Lecture 04 to a real dataset ( Hospital 
+Readmission Prediction – Synthetic Dataset from Kaggle ). The report must demonstrate 
+understanding of each step, from project charter creation to presentation and automation, while 
+critically reflecting on challenges such as data quality, organizational context, and iterative 
+refinement.  
+ 
+Dataset  
+Students must use the given Hospital Readmission Prediction Dataset (Synthetic)  with 30,000 
+patient records . Students may use readmitted_30_days  (Yes/No)  as the target variable .  
+Data Dictionary  - Hospital Readmission Dataset  
+Variable Name  Type  Description  
+patient_id  Identifier  Unique identifier for each patient record  
+age Numeric  Patient’s age in years  
+gender  Categorical  Biological sex of the patient  
+blood_pressure  Numeric  Average blood pressure reading during hospitalization  
+Page 2 of 4 
+ cholesterol  Numeric  Cholesterol level (mg/dL)  
+bmi Numeric  Body Mass Index (kg/m²)  
+diabetes  Categorical  Whether the patient has diabetes  
+hypertension  Categorical  Whether the patient has hypertension  
+medication_count  Numeric  Number of medications prescribed during hospitalization  
+length_of_stay  Numeric  Number of days hospitalized during the most recent admission  
+discharge_destination  Categorical  Where the patient was discharged to  
+readmitted_30_days  Target 
+(Binary)  Whether the patient was readmitted within 30 days of 
+discharge  
+ 
+ 
+Report Structure & Expectations  
+1. Introduction & Project Charter  
+• Define the research problem and its societal/business impact.  
+• Draft a mini project charter  including:  
+o Research goal  
+o Mission and context  
+o Expected deliverables and success measures  
+o Timeline (hypothetical)  
+• Show awareness of organizational context and stakeholder expectations.  
+2. Data Retrieval  
+• Discuss ethical considerations (synthetic vs. real patient data).  
+• Reflect on data access challenges  (linking back to lecture content on “Chinese walls” 
+and organizational politics).  
+ 
+ 
+Page 3 of 4 
+ 3. Data Preparation  
+• Perform cleansing (fixing impossible values, handling missing data).  
+• Integrate and transform variables (e.g., encoding categorical features).  
+• Document data quality checks  and explain why they matter (“garbage in = garbage 
+out”).  
+• Provide examples of outlier detection and correction.  
+4. Exploratory Data Analysis (EDA)  
+• Use descriptive statistics and visualizations (histograms, boxplots, correlation heatmaps).  
+• Identify patterns, distributions, and anomalies.  
+• Discuss how EDA informs model selection.  
+• Reflect on iterative nature (e.g., discovering outliers that require revisiting preparation).  
+5. Modeling  
+• Compare at least two classification models  (e.g., Logistic Regression, Random Forest, 
+XGBoost).  
+• Evaluate using multiple metrics: accuracy, precision, recall, F1 -score, ROC -AUC.  
+• Include cross -validation and hyperparameter tuning.  
+• Discuss trade -offs between simple vs. complex models (linking to lecture insight: “simple 
+models often outperform one complicated model”).  
+6. Presentation & Automation  
+• Present findings in a way suitable for hospital administrators (tables, charts, dashboards).  
+• Discuss automation possibilities:  
+o Scheduled retraining  
+o Integration into hospital IT systems  
+o Alerts for high -risk patients  
+• Reflect on business politics and communication skills  needed for adoption.  
+Page 4 of 4 
+ 7. Conclusion  
+• Summarize findings, limitations, and implications.  
+• Suggest improvements and future research directions.  
+• Reflect on the iterative nature of the process and lessons learned.  
+ 
+Submission Requirements  
+Students must submit a report that is five pages long in PDF format, and the report should include 
+embedded figures and tables to support the analysis. Alongside the report, students are required to 
+provide the Python notebook or script that was used to co nduct the data analysis. Finally, all 
+sources and references must be cited properly, following either APA or IEEE referencing style.   
+ 
+ 
+Evaluation Criteria  
+Component  Weight  
+Project Charter & Problem Framing  15% 
+Data Retrieval & Quality Reflection  15% 
+Data Preparation & Cleansing  20% 
+EDA & Insights  15% 
+Modeling & Evaluation  20% 
+Presentation & Automation  10% 
+Structure, Clarity & Code Quality  5% 
+ 
+ 

@@ -1,0 +1,10 @@
+import pandas as pd
+df = pd.read_csv("../hospital_readmissions_30k.csv")
+print("Blood Pressure Head:")
+print(df['blood_pressure'].head(10))
+print("Blood Pressure Unique count:")
+print(df['blood_pressure'].nunique())
+print("Gender unique:")
+print(df['gender'].value_counts())
+print("Discharge_destination unique:")
+print(df['discharge_destination'].value_counts())
